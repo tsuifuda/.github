@@ -8,6 +8,12 @@ Take a support inbox: the team can still filter requests by date or status, whil
 
 > The new version is in development. We’re moving the project to this organization. The [previous version (0.1.0)](https://github.com/BatakoStudio/passkey-vault-sdk/tree/v0.1.0) remains available in the original repository.
 
+## Introduction slides / 紹介スライド
+
+<a href="https://speakerdeck.com/tsuifuda/tsuifuda-intro-en"><img src="https://raw.githubusercontent.com/tsuifuda/.github/main/profile/assets/tsuifuda-intro-cover.png" width="640" alt="Tsuifuda Passkey Vault introduction: Protect what’s private. Work as usual."></a>
+
+[English](https://speakerdeck.com/tsuifuda/tsuifuda-intro-en) · [日本語](https://speakerdeck.com/tsuifuda/tsuifuda-intro-ja)
+
 ## 日本語
 
 **日々の業務に使う項目はそのまま。見せる相手を限りたい情報だけを守る。**
